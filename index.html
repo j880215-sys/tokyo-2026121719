@@ -245,12 +245,13 @@ dialog.qr p{font-size:14px;margin:10px 0 0;color:var(--ink-soft)}
 @keyframes hop{0%{transform:translateY(0)}40%{transform:translateY(-22px) rotate(-6deg)}70%{transform:translateY(0) scaleY(.9)}85%{transform:translateY(-5px)}100%{transform:translateY(0)}}
 @keyframes pop{0%{opacity:0;transform:translateY(22px) scale(.96)}55%{opacity:1;transform:translateY(-9px) scale(1.015)}78%{transform:translateY(3px) scale(.998)}100%{transform:none}}
 
-/* 減少動態效果：系統設定或頁尾按鈕 */
+/* 減少動態效果：跟隨系統設定；頁尾按鈕可強制開（.motion-on）或關（.calm） */
 @media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .snow{display:none}
-  .train{transform:translateX(185%)}
+  html:not(.motion-on) *,html:not(.motion-on) *::before,html:not(.motion-on) *::after{animation:none!important;transition:none!important}
+  html:not(.motion-on) .snow{display:none}
+  html:not(.motion-on) .train{transform:translateX(185%)}
 }
+.motion-hint{font-size:13px;color:var(--ink-soft);margin:8px auto 0;max-width:22em}
 html.calm *,html.calm *::before,html.calm *::after{animation:none!important;transition:none!important}
 html.calm .snow{display:none}
 html.calm .train{transform:translateX(185%)}
@@ -436,6 +437,7 @@ html.calm .train{transform:translateX(185%)}
       <p class="bye">一路順風！</p>
       <p class="small muted">勾選與填寫的內容只存在這支手機的瀏覽器裡</p>
       <button type="button" class="motion-btn" id="motionBtn">關閉動畫</button>
+      <p class="motion-hint" id="motionHint" hidden>你的手機開了「減少動態效果」，所以動畫預設關閉；按上面的按鈕就能打開。</p>
     </div>
   </footer>
 </main>
@@ -476,18 +478,26 @@ html.calm .train{transform:translateX(185%)}
   document.querySelectorAll('img[data-pic]').forEach(function(i){ i.src = pic(i.getAttribute('data-pic')); });
   function ico(id){ return '<svg aria-hidden="true"><use href="#i-' + id + '"/></svg>'; }
   var calmMQ = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches:false };
-  function calm(){ return calmMQ.matches || root.classList.contains('calm'); }
+  function calm(){ return root.classList.contains('calm') || (calmMQ.matches && !root.classList.contains('motion-on')); }
 
-  /* ---------- 動畫開關 ---------- */
+  /* ---------- 動畫開關：'on' 強制開、'off' 強制關、沒設定就跟隨系統 ---------- */
   var motionBtn = document.getElementById('motionBtn');
-  function syncMotion(){ motionBtn.textContent = root.classList.contains('calm') ? '開啟動畫' : '關閉動畫'; }
-  if(store('calm') === '1') root.classList.add('calm');
-  syncMotion();
+  var motionHint = document.getElementById('motionHint');
+  var motionPref = store('motion');
+  if(motionPref === null && store('calm') === '1') motionPref = 'off';
+  function applyMotion(){
+    root.classList.toggle('calm', motionPref === 'off');
+    root.classList.toggle('motion-on', motionPref === 'on');
+    motionBtn.textContent = calm() ? '開啟動畫' : '關閉動畫';
+    motionHint.hidden = !(calmMQ.matches && motionPref !== 'on');
+  }
+  applyMotion();
   motionBtn.addEventListener('click', function(){
-    root.classList.toggle('calm');
-    store('calm', root.classList.contains('calm') ? '1' : '0');
-    syncMotion();
+    motionPref = calm() ? 'on' : 'off';
+    store('motion', motionPref);
+    applyMotion();
   });
+  if(calmMQ.addEventListener) calmMQ.addEventListener('change', applyMotion);
 
   /* ---------- 雪花 ---------- */
   var snow = document.getElementById('snow');
