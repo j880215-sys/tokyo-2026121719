@@ -87,7 +87,7 @@ main{padding-top:calc(60px + env(safe-area-inset-top))}
 .sec.open .chev svg{transform:rotate(180deg)}
 .sec-wrap{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.25,1,.5,1)}
 .sec.open .sec-wrap{grid-template-rows:1fr}
-.sec-body{overflow:hidden;min-height:0;margin:0 -4px}
+.sec-body{position:relative;overflow:hidden;min-height:0;margin:0 -4px}
 .sec-inner{padding:18px 4px 8px}
 .sec-ic{width:54px;height:54px;flex:none;border:var(--line);border-radius:50%;display:grid;place-items:center;background:var(--card);overflow:hidden}
 .sec-ic img{width:44px;height:44px;object-fit:contain;animation:sway 4s ease-in-out infinite}
@@ -209,7 +209,7 @@ details.howto li{margin-bottom:6px}
 .prog{font-size:13px;background:var(--paper);border:2px solid var(--ink);border-radius:999px;padding:1px 10px;white-space:nowrap}
 .check{list-style:none;margin:0;padding:0}
 .check li+li{border-top:2px dotted rgba(62,58,57,.35)}
-.check label{display:flex;gap:12px;align-items:flex-start;padding:9px 0;cursor:pointer}
+.check label{position:relative;display:flex;gap:12px;align-items:flex-start;padding:9px 0;cursor:pointer}
 .check input{position:absolute;opacity:0;width:1px;height:1px}
 .box{width:24px;height:24px;flex:none;border:var(--line);border-radius:7px;background:var(--paper);display:grid;place-items:center;margin-top:1px;transition:background .15s,transform .15s}
 .box svg{width:15px;height:15px;opacity:0;transform:scale(.4);transition:opacity .15s,transform .25s cubic-bezier(.34,1.56,.64,1)}
