@@ -189,6 +189,9 @@ details.howto li{margin-bottom:6px}
 .tag.shinkansen{background:var(--yellow)}
 .tag.keisei{background:var(--coral)}
 .tag.walk{background:var(--paper)}
+.tag.bus{background:var(--blue-t)}
+.tag.taxi{background:var(--yellow-t)}
+.mv .btns{margin-top:6px}
 .spot{background:var(--card);border:var(--line);border-radius:18px;padding:10px 14px 12px;position:relative}
 .spot h4{font-weight:400;font-size:17px;margin:0;line-height:1.4;padding-right:46px}
 .spot h4 span{background:linear-gradient(transparent 62%,var(--blue-t) 62%)}
@@ -263,6 +266,13 @@ h3.has-sub{margin:0;display:block}
 .lounge>.btns{margin-top:14px}
 .qr-btn{background:var(--yellow);font-size:15px;padding:6px 14px 6px 8px;gap:6px}
 .qr-btn img{width:26px;height:26px;object-fit:contain}
+.driver{margin:10px 0 4px;padding:10px 14px;border:2.5px solid var(--ink);border-radius:16px;background:var(--yellow-t);display:flex;flex-direction:column;gap:2px}
+.driver small{font-size:12px;color:var(--ink-soft)}
+.hotel .driver b{font-size:21px;line-height:1.35}
+.driver span{font-size:18px}
+.kv.access{grid-template-columns:auto 1fr;gap:8px 10px;font-size:14px;line-height:1.55;margin-top:10px}
+.kv.access dt{font-size:12px;color:var(--ink);background:var(--blue-t);border:2px solid var(--ink);border-radius:999px;padding:0 7px;height:fit-content;white-space:nowrap}
+.kv.access b{font-weight:400;font-size:14px;color:var(--coral-ink)}
 .field{width:100%;margin-top:8px;font:inherit;font-size:15px;padding:8px 12px;border:2.5px solid var(--ink);border-radius:12px;background:var(--yellow-t);color:var(--ink)}
 .field::placeholder{color:#8f8885}
 
@@ -316,7 +326,9 @@ html.calm .train{transform:translateX(185%)}
     <symbol id="i-plane" viewBox="0 0 24 24"><path d="M21 15.5 13.5 11V5.5a1.5 1.5 0 0 0-3 0V11L3 15.5v2l7.5-2.3v3.6L8.5 20.5V22l3.5-1 3.5 1v-1.5l-2-1.7v-3.6l7.5 2.3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
     <symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="15" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 11h14M9 21l1.5-3M15 21l-1.5-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="9" cy="14.5" r="1" fill="currentColor"/><circle cx="15" cy="14.5" r="1" fill="currentColor"/></symbol>
     <symbol id="i-bullet" viewBox="0 0 24 24"><path d="M2 17h15c3 0 5-2 5-4 0-3-5-6-11-6H2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M2 12h15M2 20.5h20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-    <symbol id="i-walk" viewBox="0 0 24 24"><circle cx="13" cy="4" r="2" fill="currentColor"/><path d="m9 22 3-7 3 3v4M7 12l3-4h4l2 4 3 1M12 8l-1 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-bus" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 10h16M8 21v-3M16 21v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="8" cy="14" r="1" fill="currentColor"/><circle cx="16" cy="14" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-taxi" viewBox="0 0 24 24"><path d="M9 4h6l1 3M3 16v-4l2.5-5h13L21 12v4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M3 16v3h3v-3M18 16v3h3v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="7.5" cy="13" r="1" fill="currentColor"/><circle cx="16.5" cy="13" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-walk"viewBox="0 0 24 24"><circle cx="13" cy="4" r="2" fill="currentColor"/><path d="m9 22 3-7 3 3v4M7 12l3-4h4l2 4 3 1M12 8l-1 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
     <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3h3l1.5 4.5-2 1.5a12 12 0 0 0 6 6l1.5-2 4.5 1.5v3a2 2 0 0 1-2 2A17 17 0 0 1 4.5 5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
@@ -474,10 +486,16 @@ html.calm .train{transform:translateX(185%)}
       <h3 class="has-sub"><button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-hotel"><span class="sub-label">住宿 <img src="data:image/webp;base64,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" alt="" class="sub-ic"></span><span class="chev2" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></h3>
     <div class="sub-wrap" id="sub-hotel" inert><div class="sub-body"><div class="sub-inner">
       <div class="hotel">
-        <div class="top"><b>Sophie 飯店</b><span class="when">12/17 – 12/18・1 晚</span></div>
-        <p>12/18 中午 12:00 退房・地址、電話待填（填好會存在這支手機）</p>
-        <input class="field" id="sophieNote" type="text" placeholder="在這裡貼上 Sophie 飯店地址或備註" autocomplete="off">
-        <div class="btns"><a class="btn" id="sophieMap" href="#" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Google 地圖</a></div>
+        <div class="top"><b>Mystays Premier 成田</b><span class="when">12/17 – 12/18・1 晚</span></div>
+        <p>成田機場旁（車程約 15 分）。入住 15:00 起；官方退房 11:00，打算 12:00 退房要先跟櫃台確認。</p>
+        <div class="driver"><small>給計程車司機看</small><b>ホテルマイステイズプレミア成田</b><span>千葉県成田市大山 31</span></div>
+        <dl class="kv access">
+          <dt>接駁車</dt><dd><b>T2 1 樓 26 號巴士站</b>，免費、不用預約、約 15 分。下午起大多 :10、:40 發車（15 點只有 15:40），最後一班 23:30；早上 7–11 點的車不停這間飯店。客滿就等下一班。</dd>
+          <dt>計程車</dt><dd><b>T2 1 樓計程車乘車處</b>（28、31A 號），約 15 分，跳表約 2,000–3,000 日圓。把上面的地址給司機看就好。</dd>
+          <dt>回機場</dt><dd>飯店發車 12:40、13:40、14:40、15:40、17:10、19:05、20:05、21:35（先繞 Art Hotel 成田，再到 T2 → T1，約 25 分）</dd>
+        </dl>
+        <p class="tiny-note">接駁車時刻是飯店 2024 年 1 月版，入住時跟櫃台確認最新時刻。</p>
+        <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel%20Mystays%20Premier%20Narita"><svg><use href="#i-pin"/></svg>Google 地圖</a><a class="btn" href="tel:+81476331661"><svg><use href="#i-phone"/></svg>0476-33-1661</a><a class="btn" target="_blank" rel="noopener" href="https://mystays-upload-prod.s3.ap-northeast-1.amazonaws.com/Shuttle_Bus_202401_f2bac40cfa_0c7bfbdc47.pdf"><svg><use href="#i-bus"/></svg>接駁車時刻表</a></div>
       </div>
       <div class="hotel">
         <div class="top"><b>R&amp;B 飯店 上野廣小路</b><span class="when">12/18 – 12/19・1 晚</span></div>
@@ -557,6 +575,7 @@ html.calm .train{transform:translateX(185%)}
   }
   function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
   function mapUrl(q){ return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q); }
+  function dirUrl(a, b){ return 'https://www.google.com/maps/dir/?api=1&origin=' + encodeURIComponent(a) + '&destination=' + encodeURIComponent(b) + '&travelmode=transit'; }
   function pic(k){ var e = document.querySelector('#bank img[data-k="' + k + '"]'); return e ? e.getAttribute('src') : ''; }
   document.querySelectorAll('img[data-pic]').forEach(function(i){ i.src = pic(i.getAttribute('data-pic')); });
   function ico(id){ return '<svg aria-hidden="true"><use href="#i-' + id + '"/></svg>'; }
@@ -611,17 +630,19 @@ html.calm .train{transform:translateX(185%)}
   setInterval(countdown, 60e3);
 
   /* ---------- 每日行程資料 ---------- */
-  var TAGS = { plane:['plane','飛機'], jr:['train','JR'], metro:['train','地鐵'], shinkansen:['bullet','新幹線'], keisei:['train','京成'], walk:['walk','步行'] };
+  var TAGS = { plane:['plane','飛機'], jr:['train','JR'], metro:['train','地鐵'], shinkansen:['bullet','新幹線'], keisei:['train','京成'], walk:['walk','步行'], bus:['bus','接駁車'], taxi:['taxi','計程車'] };
   var DAYS = [
-    { date:'12/17', wd:'週四', title:'抵達東京・六本木燈海', stay:'住 Sophie 飯店', tint:'var(--blue-t)', img:'day1',
-      tip:'落地後時間不多，重點放在晚上的六本木聖誕燈；けやき坂 17:00–22:00 點燈，東京中城 17:00–23:00。',
+    { date:'12/17', wd:'週四', title:'抵達成田・六本木燈海', stay:'住 Mystays Premier 成田', tint:'var(--blue-t)', img:'day1',
+      tip:'飯店在成田機場旁，到六本木單程約 1.5 小時。先入住放行李再進市區；回程要趕 21:23 從六本木出發的車，才接得上飯店最後的接駁車。',
       items:[
         { t:'10:10', k:'move', tag:'plane', text:'JX802 桃園 T1 → 成田 T2', sub:'星宇航空・座位 38C', ok:'已訂' },
         { t:'14:20', k:'spot', title:'抵達成田 T2・入境', sub:'出示 Visit Japan Web QR（「航班」區可一鍵打開），入境＋領行李約 45–60 分', q:'成田空港 第2ターミナル' },
-        { t:'15:30', k:'move', tag:'keisei', text:'成田 → 市區，先到 Sophie 飯店放行李', sub:'Skyliner 到上野約 45 分／N\'EX 到東京約 60 分，看飯店位置選' },
-        { t:'17:30', k:'move', tag:'metro', text:'前往六本木', sub:'日比谷線／大江戶線「六本木」站' },
-        { t:'17:45', k:'spot', title:'東京中城 MIDTOWN CHRISTMAS', sub:'草地上的燈海，還有泡泡和雪花演出（泡泡到 12/20），免費', q:'東京ミッドタウン' },
-        { t:'18:45', k:'food', title:'晚餐吃六本木', img:'ramen',
+        { t:'15:40', k:'move', tag:'bus', text:'飯店免費接駁車 T2 → Mystays', sub:'T2 1 樓 26 號巴士站，每小時 :10、:40 發車，約 15 分；趕不上就到同層計程車站（約 15 分）。詳見「準備 → 住宿」' },
+        { t:'16:00', k:'spot', title:'Mystays Premier 成田 入住', sub:'15:00 起可入住；放行李、換保暖衣服，晚上會冷', q:'ホテルマイステイズプレミア成田' },
+        { t:'16:30', k:'move', tag:'taxi', text:'飯店 → 空港第2ビル站', sub:'請櫃台幫忙叫車，約 15 分、跳表約 2,000–3,000 日圓；想省錢就搭 17:10 飯店接駁車回機場，到六本木會晚 40 分左右' },
+        { t:'16:50', k:'move', tag:'keisei', text:'空港第2ビル → 六本木', sub:'京成線直通都營淺草線，到大門轉大江戶線（或東銀座轉日比谷線），約 1.5 小時、約 1,500 日圓；用下面按鈕查當下班次', dir:['空港第2ビル駅','六本木駅'] },
+        { t:'18:20', k:'spot', title:'東京中城 MIDTOWN CHRISTMAS', sub:'草地上的燈海，還有泡泡和雪花演出（泡泡到 12/20），免費', q:'東京ミッドタウン' },
+        { t:'19:00', k:'food', title:'晚餐吃六本木', img:'ramen',
           picks:[
             ['つるとんたん 六本木','大碗創意烏龍麵，開到很晚','つるとんたん 六本木店'],
             ['権八 西麻布','《追殺比爾》場景原型的居酒屋，氣氛滿分（建議訂位）','権八 西麻布'],
@@ -629,18 +650,20 @@ html.calm .train{transform:translateX(185%)}
             ['一蘭 六本木','24 小時豚骨拉麵，不想排隊的備案','一蘭 六本木店']
           ],
           s:[['六本木 拉麵','六本木 ラーメン'],['六本木 燒肉','六本木 焼肉'],['六本木 壽喜燒','六本木 すき焼き'],['麻布十番 甜點','麻布十番 スイーツ']] },
-        { t:'20:00', k:'spot', must:1, title:'六本木之丘 けやき坂燈海', sub:'白藍兩色約 97 萬燈；站在坂道上往東京鐵塔方向拍最經典', q:'六本木ヒルズ けやき坂' },
-        { t:'20:40', k:'spot', title:'六本木之丘 聖誕市集', sub:'德國風木屋小攤：熱紅酒、德式香腸、聖誕小物（11/21–12/25）', q:'六本木ヒルズ クリスマスマーケット' },
-        { t:'21:15', k:'spot', opt:1, title:'東京 City View 夜景', sub:'森大樓 52F 室內展望台，看東京鐵塔夜景；營業時間以官網為準', q:'東京シティビュー' },
-        { t:'22:00', k:'move', tag:'metro', text:'回 Sophie 飯店休息' }
+        { t:'20:15', k:'spot', must:1, title:'六本木之丘 けやき坂燈海', sub:'白藍兩色約 97 萬燈；站在坂道上往東京鐵塔方向拍最經典', q:'六本木ヒルズ けやき坂' },
+        { t:'20:40', k:'spot', opt:1, title:'六本木之丘 聖誕市集', sub:'德國風木屋小攤：熱紅酒、德式香腸、聖誕小物（11/21–12/25）；21:10 前要往車站走', q:'六本木ヒルズ クリスマスマーケット' },
+        { t:'21:23', k:'move', tag:'metro', text:'末班要搭：大江戶線 六本木 → 大門 → 京成直通 → 空港第2ビル', sub:'22:51 到、約 1,480 日圓（平日班次）。錯過的話下一班 23:31 才到，飯店接駁車已收班，要搭計程車回飯店', dir:['六本木駅','空港第2ビル駅'] },
+        { t:'23:10', k:'move', tag:'bus', text:'飯店接駁車 T2 → Mystays', sub:'T2 1 樓 26 號巴士站，23:10、23:30（最後一班）；沒趕上就搭計程車' }
       ] },
-    { date:'12/18', wd:'週五', title:'上野・中目黑・東京車站燈', stay:'住 R&B 飯店 上野廣小路', tint:'var(--coral-t)', img:'day2',
-      tip:'早上睡飽，12:00 才退房。下午用日比谷線一條線串起來：仲御徒町 → 中目黑、中目黑 → 日比谷都直達；中目黑時間較短，星巴克烘焙工坊優先。',
+    { date:'12/18', wd:'週五', title:'成田 → 上野・中目黑・東京車站燈', stay:'住 R&B 飯店 上野廣小路', tint:'var(--coral-t)', img:'day2',
+      tip:'早上睡飽，12:00 退房後搭計程車到機場站坐 Skyliner 進上野。下午用日比谷線一條線串起來：仲御徒町 → 中目黑、中目黑 → 日比谷都直達；星巴克烘焙工坊優先。',
       items:[
-        { t:'10:30', k:'spot', title:'睡飽＋飯店附近吃早午餐', sub:'12:00 前退房就好，慢慢整理行李；按下方按鈕找附近的早餐店', q:'モーニング カフェ' },
-        { t:'12:00', k:'move', tag:'metro', text:'Sophie 飯店退房 → 上野', sub:'最近站：上野廣小路（銀座線）／仲御徒町（日比谷線）／JR 御徒町' },
-        { t:'12:40', k:'spot', title:'R&B 上野廣小路 寄放行李', sub:'入住時間依飯店規定，先寄放行李再出門', q:'R&Bホテル上野広小路' },
-        { t:'13:00', k:'food', title:'午餐吃上野', img:'dorayaki',
+        { t:'10:00', k:'spot', title:'睡飽＋飯店吃早餐、整理行李', sub:'有沒有含早餐看訂房方案；飯店官方退房時間是 11:00，要待到 12:00 記得先跟櫃台確認', q:'ホテルマイステイズプレミア成田' },
+        { t:'12:00', k:'move', tag:'taxi', text:'退房 → 空港第2ビル站', sub:'請櫃台幫忙叫車，約 15 分、跳表約 2,000–3,000 日圓。省錢可搭 12:40 飯店接駁車（約 13:05 到 T2），下午行程整體晚 40 分' },
+        { t:'12:30', k:'move', tag:'keisei', text:'Skyliner 空港第2ビル → 京成上野', sub:'約 40 分、約 2,600 日圓（站內售票機或 App 買）；不趕時間可搭京成本線特急，約 75 分、約 1,100 日圓', dir:['空港第2ビル駅','京成上野駅'] },
+        { t:'13:15', k:'move', tag:'walk', text:'京成上野 → R&B 飯店', sub:'約 10 分' },
+        { t:'13:30', k:'spot', title:'R&B 上野廣小路 寄放行李', sub:'入住時間依飯店規定，先寄放行李再出門', q:'R&Bホテル上野広小路' },
+        { t:'13:45', k:'food', title:'午餐吃上野', img:'dorayaki',
           picks:[
             ['井泉 本店','炸豬排三明治的發源店，豬排軟到用筷子就切得開','とんかつ 井泉 本店'],
             ['阿美橫丁','邊走邊吃：水果串、海鮮丼、零食藥妝一次逛','アメヤ横丁'],
@@ -648,27 +671,27 @@ html.calm .train{transform:translateX(185%)}
             ['みはし 上野本店','日式餡蜜、蜜豆甜點','みはし 上野本店']
           ],
           s:[['上野 炸豬排','上野 とんかつ'],['上野 海鮮丼','上野 海鮮丼'],['御徒町 拉麵','御徒町 ラーメン'],['上野 和菓子','上野 和菓子']] },
-        { t:'14:15', k:'move', tag:'metro', text:'日比谷線 仲御徒町 → 中目黑', sub:'直達約 30 分，不用轉車' },
-        { t:'14:50', k:'spot', must:1, title:'星巴克臻選 東京烘焙工坊', sub:'隈研吾設計的 4 層樓旗艦店，限定飲品和麵包；平日下午人較少', q:'スターバックス リザーブ ロースタリー 東京' },
-        { t:'16:00', k:'spot', title:'目黑川散步＋中目黑高架下', sub:'沿河小店與選物店，高架橋下一整排咖啡和餐廳', q:'中目黒高架下' },
-        { t:'16:40', k:'food', title:'順路逛逛（挑 1–2 間）', img:'coffee',
+        { t:'14:50', k:'move', tag:'metro', text:'日比谷線 仲御徒町 → 中目黑', sub:'直達約 30 分，不用轉車' },
+        { t:'15:25', k:'spot', must:1, title:'星巴克臻選 東京烘焙工坊', sub:'隈研吾設計的 4 層樓旗艦店，限定飲品和麵包；平日下午人較少', q:'スターバックス リザーブ ロースタリー 東京' },
+        { t:'16:30', k:'spot', title:'目黑川散步＋中目黑高架下', sub:'沿河小店與選物店，高架橋下一整排咖啡和餐廳', q:'中目黒高架下' },
+        { t:'17:00', k:'food', title:'順路逛逛（挑 1–2 間）', img:'coffee',
           picks:[
             ['TRAVELER’S FACTORY 中目黑','旅人筆記本的店，蓋章、文具控必逛',"TRAVELER'S FACTORY 中目黒"],
             ['中目黑 蔦屋書店','在高架下，書＋咖啡＋雜貨','中目黒 蔦屋書店'],
             ['ONIBUS COFFEE','老屋改建的人氣咖啡，窗外就是電車','ONIBUS COFFEE 中目黒']
           ],
           s:[['中目黑 咖啡','中目黒 カフェ'],['中目黑 選物店','中目黒 セレクトショップ'],['中目黑 甜點','中目黒 スイーツ']] },
-        { t:'17:40', k:'move', tag:'metro', text:'日比谷線 中目黑 → 日比谷', sub:'約 20 分，出站步行 5 分到丸之內仲通' },
-        { t:'18:10', k:'spot', must:1, title:'丸之內仲通 香檳金燈海', sub:'整條石板路的行道樹都點滿金色燈，12 月點燈到 24:00', q:'丸の内仲通り' },
-        { t:'18:50', k:'spot', must:1, title:'東京車站丸之內站舍夜景', sub:'紅磚站舍打燈超美；上 KITTE 6F 屋上庭園可以免費從上方看', q:'KITTE丸の内 屋上庭園' },
-        { t:'19:30', k:'food', title:'晚餐吃東京車站', img:'ramen',
+        { t:'18:00', k:'move', tag:'metro', text:'日比谷線 中目黑 → 日比谷', sub:'約 20 分，出站步行 5 分到丸之內仲通' },
+        { t:'18:30', k:'spot', must:1, title:'丸之內仲通 香檳金燈海', sub:'整條石板路的行道樹都點滿金色燈，12 月點燈到 24:00', q:'丸の内仲通り' },
+        { t:'19:10', k:'spot', must:1, title:'東京車站丸之內站舍夜景', sub:'紅磚站舍打燈超美；上 KITTE 6F 屋上庭園可以免費從上方看', q:'KITTE丸の内 屋上庭園' },
+        { t:'19:50', k:'food', title:'晚餐吃東京車站', img:'ramen',
           picks:[
             ['東京拉麵街','車站地下的名店街，六厘舍沾麵最有名（要排隊）','東京ラーメンストリート'],
             ['東京車站一番街','角色街、零食樂園，也有很多餐廳','東京駅一番街'],
             ['Gransta 東京','站內便當、甜點、伴手禮一次買齊','グランスタ東京']
           ],
           s:[['東京車站 拉麵','東京駅 ラーメン'],['東京車站 壽司','東京駅 寿司'],['東京車站 伴手禮','東京駅 お土産']] },
-        { t:'21:15', k:'move', tag:'jr', text:'JR 東京 → 御徒町', sub:'山手線／京濱東北線約 5 分，回 R&B check in' }
+        { t:'21:30', k:'move', tag:'jr', text:'JR 東京 → 御徒町', sub:'山手線／京濱東北線約 5 分，回 R&B check in' }
       ] },
     { date:'12/19', wd:'週六', title:'熱海小旅行 → 回家', stay:'TR875 19:45 成田起飛', tint:'var(--green-t)', img:'day3',
       tip:'今天要趕飛機：熱海最晚 14:40 左右出發回東京，16:30 前拿好行李往京成上野。',
@@ -705,7 +728,8 @@ html.calm .train{transform:translateX(185%)}
       var tg = TAGS[it.tag];
       h += '<div class="mv"><span class="tag ' + it.tag + '">' + ico(tg[0]) + tg[1] + '</span>' +
            (it.ok ? '<span class="badge ok">' + it.ok + '</span>' : '') + esc(it.text) +
-           (it.sub ? '<span class="sub">' + esc(it.sub) + '</span>' : '') + '</div>';
+           (it.sub ? '<span class="sub">' + esc(it.sub) + '</span>' : '') +
+           (it.dir ? '<div class="btns"><a class="btn" target="_blank" rel="noopener" href="' + dirUrl(it.dir[0], it.dir[1]) + '">' + ico('search') + '查路線・班次</a></div>' : '') + '</div>';
     } else if(it.k === 'spot'){
       h += '<div class="spot">' + (it.must ? '<span class="badge">必去</span>' : it.opt ? '<span class="badge opt">加碼</span>' : '') +
            '<h4><span>' + esc(it.title) + '</span></h4><p>' + esc(it.sub) + '</p>' +
@@ -784,8 +808,8 @@ html.calm .train{transform:translateX(185%)}
   /* ---------- 清單 ---------- */
   var LISTS = {
     todo:[
-      ['填上 Sophie 飯店地址（下方住宿卡）'],
-      ['決定 12/17 成田 → 市區的交通（Skyliner 單程／N\'EX）'],
+      ['問 Mystays 能不能 12/18 延到 12:00 退房（官方 11:00）'],
+      ['截圖存好 Mystays 日文地址＋接駁車時刻（下方住宿卡）'],
       ['Skyliner Face Check in Go 臉部註冊'],
       ['星宇 JX802 線上報到'],
       ['酷航 TR875 線上報到＋確認行李額度'],
@@ -795,7 +819,7 @@ html.calm .train{transform:translateX(185%)}
     ],
     pre:[
       ['機票（JX802 去／TR875 回）', 1],
-      ['住宿（Sophie／R&B 上野廣小路）', 1],
+      ['住宿（Mystays 成田／R&B 上野廣小路）', 1],
       ['網路', 1],
       ['回程 Skyliner（上野 → 成田）', 1],
       ['回程桃園機場接送', 1],
@@ -821,6 +845,8 @@ html.calm .train{transform:translateX(185%)}
     return '<li><label><input type="checkbox" data-key="' + key + '" data-list="' + listId + '"' + (on ? ' checked' : '') + '>' +
       '<span class="box">' + ico('tick') + '</span><span class="txt">' + esc(text) + '</span></label></li>';
   }
+  // 待辦第 1、2 項換了內容（Sophie → Mystays），舊的勾選清掉一次
+  if(store('todo-v') !== '2'){ store('todo:0', '0'); store('todo:1', '0'); store('todo-v', '2'); }
   Object.keys(LISTS).forEach(function(id){
     var ul = document.querySelector('ul[data-list="' + id + '"]');
     ul.innerHTML = LISTS[id].map(function(x, i){ return checkItem(id, i, x[0], x[1]); }).join('');
@@ -858,13 +884,6 @@ html.calm .train{transform:translateX(185%)}
     updateProg();
   });
 
-  /* ---------- Sophie 飯店備註 ---------- */
-  var note = document.getElementById('sophieNote');
-  var sMap = document.getElementById('sophieMap');
-  note.value = store('sophie') || '';
-  function syncSophie(){ sMap.href = mapUrl(note.value.trim() || 'Sophie Hotel Tokyo'); }
-  note.addEventListener('input', function(){ store('sophie', note.value); syncSophie(); });
-  syncSophie();
 
   /* ---------- QR 視窗 ---------- */
   var QR = {
