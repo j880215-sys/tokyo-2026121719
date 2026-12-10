@@ -487,7 +487,7 @@ html.calm .train{transform:translateX(185%)}
     <div class="sub-wrap" id="sub-hotel" inert><div class="sub-body"><div class="sub-inner">
       <div class="hotel">
         <div class="top"><b>Mystays Premier 成田</b><span class="when">12/17 – 12/18・1 晚</span></div>
-        <p>成田機場旁（車程約 15 分）。入住 15:00 起；官方退房 11:00，打算 12:00 退房要先跟櫃台確認。</p>
+        <p>成田機場旁（車程約 15 分）。女友的組員飯店，隔天退房時間不受限。</p>
         <div class="driver"><small>給計程車司機看</small><b>ホテルマイステイズプレミア成田</b><span>千葉県成田市大山 31</span></div>
         <dl class="kv access">
           <dt>接駁車</dt><dd><b>T2 1 樓 26 號巴士站</b>，免費、不用預約、約 15 分。下午起大多 :10、:40 發車（15 點只有 15:40），最後一班 23:30；早上 7–11 點的車不停這間飯店。客滿就等下一班。</dd>
@@ -633,14 +633,15 @@ html.calm .train{transform:translateX(185%)}
   var TAGS = { plane:['plane','飛機'], jr:['train','JR'], metro:['train','地鐵'], shinkansen:['bullet','新幹線'], keisei:['train','京成'], walk:['walk','步行'], bus:['bus','接駁車'], taxi:['taxi','計程車'] };
   var DAYS = [
     { date:'12/17', wd:'週四', title:'抵達成田・六本木燈海', stay:'住 Mystays Premier 成田', tint:'var(--blue-t)', img:'day1',
-      tip:'飯店在成田機場旁，到六本木單程約 1.5 小時。先入住放行李再進市區；回程要趕 21:23 從六本木出發的車，才接得上飯店最後的接駁車。',
+      tip:'飯店在成田機場旁。先入住放行李，去程搭 Skyliner 到上野轉日比谷線，約 1 小時 20 分；回程要趕 21:23 從六本木出發的車，才接得上飯店最後的接駁車。',
       items:[
         { t:'10:10', k:'move', tag:'plane', text:'JX802 桃園 T1 → 成田 T2', sub:'星宇航空・座位 38C', ok:'已訂' },
         { t:'14:20', k:'spot', title:'抵達成田 T2・入境', sub:'出示 Visit Japan Web QR（「航班」區可一鍵打開），入境＋領行李約 45–60 分', q:'成田空港 第2ターミナル' },
         { t:'15:40', k:'move', tag:'bus', text:'飯店免費接駁車 T2 → Mystays', sub:'T2 1 樓 26 號巴士站，每小時 :10、:40 發車，約 15 分；趕不上就到同層計程車站（約 15 分）。詳見「準備 → 住宿」' },
         { t:'16:00', k:'spot', title:'Mystays Premier 成田 入住', sub:'15:00 起可入住；放行李、換保暖衣服，晚上會冷', q:'ホテルマイステイズプレミア成田' },
         { t:'16:30', k:'move', tag:'taxi', text:'飯店 → 空港第2ビル站', sub:'請櫃台幫忙叫車，約 15 分、跳表約 2,000–3,000 日圓；想省錢就搭 17:10 飯店接駁車回機場，到六本木會晚 40 分左右' },
-        { t:'16:50', k:'move', tag:'keisei', text:'空港第2ビル → 六本木', sub:'京成線直通都營淺草線，到大門轉大江戶線（或東銀座轉日比谷線），約 1.5 小時、約 1,500 日圓；用下面按鈕查當下班次', dir:['空港第2ビル駅','六本木駅'] },
+        { t:'17:02', k:'move', tag:'keisei', text:'Skyliner 空港第2ビル → 京成上野', sub:'17:43 到，約 2,580 日圓（含指定席，站內售票機買）。比京成普通路線（17:28 發、18:59 到六本木）快約 40 分；錯過就搭下一班 Skyliner', dir:['空港第2ビル駅','京成上野駅'] },
+        { t:'17:50', k:'move', tag:'metro', text:'日比谷線 上野 → 六本木（直達）', sub:'京成上野走到地鐵上野站約 8 分，不用換車約 25 分、約 210 日圓，18:20 左右到', dir:['上野駅','六本木駅'] },
         { t:'18:20', k:'spot', title:'東京中城 MIDTOWN CHRISTMAS', sub:'草地上的燈海，還有泡泡和雪花演出（泡泡到 12/20），免費', q:'東京ミッドタウン' },
         { t:'19:00', k:'food', title:'晚餐吃六本木', img:'ramen',
           picks:[
@@ -658,7 +659,7 @@ html.calm .train{transform:translateX(185%)}
     { date:'12/18', wd:'週五', title:'成田 → 上野・中目黑・東京車站燈', stay:'住 R&B 飯店 上野廣小路', tint:'var(--coral-t)', img:'day2',
       tip:'早上睡飽，12:00 退房後搭計程車到機場站坐 Skyliner 進上野。下午用日比谷線一條線串起來：仲御徒町 → 中目黑、中目黑 → 日比谷都直達；星巴克烘焙工坊優先。',
       items:[
-        { t:'10:00', k:'spot', title:'睡飽＋飯店吃早餐、整理行李', sub:'有沒有含早餐看訂房方案；飯店官方退房時間是 11:00，要待到 12:00 記得先跟櫃台確認', q:'ホテルマイステイズプレミア成田' },
+        { t:'10:00', k:'spot', title:'睡飽＋飯店吃早餐、整理行李', sub:'組員飯店退房時間不受限，睡飽再走；想早點進市區就提早出門，下午行程跟著往前', q:'ホテルマイステイズプレミア成田' },
         { t:'12:00', k:'move', tag:'taxi', text:'退房 → 空港第2ビル站', sub:'請櫃台幫忙叫車，約 15 分、跳表約 2,000–3,000 日圓。省錢可搭 12:40 飯店接駁車（約 13:05 到 T2），下午行程整體晚 40 分' },
         { t:'12:30', k:'move', tag:'keisei', text:'Skyliner 空港第2ビル → 京成上野', sub:'約 40 分、約 2,600 日圓（站內售票機或 App 買）；不趕時間可搭京成本線特急，約 75 分、約 1,100 日圓', dir:['空港第2ビル駅','京成上野駅'] },
         { t:'13:15', k:'move', tag:'walk', text:'京成上野 → R&B 飯店', sub:'約 10 分' },
@@ -808,7 +809,7 @@ html.calm .train{transform:translateX(185%)}
   /* ---------- 清單 ---------- */
   var LISTS = {
     todo:[
-      ['問 Mystays 能不能 12/18 延到 12:00 退房（官方 11:00）'],
+      ['12/17 Skyliner（空港第2ビル → 京成上野，17:02 左右）可先上網買票'],
       ['截圖存好 Mystays 日文地址＋接駁車時刻（下方住宿卡）'],
       ['Skyliner Face Check in Go 臉部註冊'],
       ['星宇 JX802 線上報到'],
@@ -846,7 +847,7 @@ html.calm .train{transform:translateX(185%)}
       '<span class="box">' + ico('tick') + '</span><span class="txt">' + esc(text) + '</span></label></li>';
   }
   // 待辦第 1、2 項換了內容（Sophie → Mystays），舊的勾選清掉一次
-  if(store('todo-v') !== '2'){ store('todo:0', '0'); store('todo:1', '0'); store('todo-v', '2'); }
+  if(store('todo-v') !== '3'){ store('todo:0', '0'); if(store('todo-v') !== '2') store('todo:1', '0'); store('todo-v', '3'); }
   Object.keys(LISTS).forEach(function(id){
     var ul = document.querySelector('ul[data-list="' + id + '"]');
     ul.innerHTML = LISTS[id].map(function(x, i){ return checkItem(id, i, x[0], x[1]); }).join('');
